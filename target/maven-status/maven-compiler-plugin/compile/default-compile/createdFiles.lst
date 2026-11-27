@@ -1,7 +1,11 @@
 utils\ScreenShotUtil.class
+utils\TeamData.class
+pages\PointsTablePage.class
 utils\LogsFactory.class
 drivers\OptionsFactory.class
 utils\WaitUtil.class
+pages\NewsPage.class
 drivers\DriverFactory.class
 utils\ConfigReader.class
 pages\FooterPage.class
+pages\TeamPage.class

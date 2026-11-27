@@ -1,654 +1,116 @@
-2026-11-27 20:51:03,272 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 20:51:10,156 - Navigating to IPL homepage
-2026-11-27 20:51:10,160 - Scrolling to the bottom of the IPL homepage
-2026-11-27 20:51:10,182 - Verifying all footer sections
-2026-11-27 20:51:10,217 - All footer sections are displayed
-2026-11-27 20:51:17,970 - Navigating to IPL website
-2026-11-27 20:51:17,970 - Clicking on Teams tab
-2026-11-27 20:51:20,078 - Verifying all team logos and championship winning years
-2026-11-27 20:51:20,231 - Total team logos found: 10
-2026-11-27 20:51:20,231 - Verifying team: Chennai Super Kings
-2026-11-27 20:51:20,255 - Chennai Super Kings logo is displayed
-2026-11-27 20:51:20,428 - Verifying team: Delhi Capitals
-2026-11-27 20:51:20,505 - Delhi Capitals logo is displayed
-2026-11-27 20:51:20,794 - Verifying team: Gujarat Titans
-2026-11-27 20:51:20,826 - Gujarat Titans logo is displayed
-2026-11-27 20:51:20,978 - Verifying team: Kolkata Knight Riders
-2026-11-27 20:51:20,994 - Kolkata Knight Riders logo is displayed
-2026-11-27 20:51:21,178 - Verifying team: Lucknow Super Giants
-2026-11-27 20:51:21,209 - Lucknow Super Giants logo is displayed
-2026-11-27 20:51:21,379 - Verifying team: Mumbai Indians
-2026-11-27 20:51:21,409 - Mumbai Indians logo is displayed
-2026-11-27 20:51:21,578 - Verifying team: Punjab Kings
-2026-11-27 20:51:21,610 - Punjab Kings logo is displayed
-2026-11-27 20:51:21,777 - Verifying team: Rajasthan Royals
-2026-11-27 20:51:21,809 - Rajasthan Royals logo is displayed
-2026-11-27 20:51:21,994 - Verifying team: Royal Challengers Bengaluru
-2026-11-27 20:51:22,028 - Royal Challengers Bengaluru logo is displayed
-2026-11-27 20:51:22,194 - Verifying team: Sunrisers Hyderabad
-2026-11-27 20:51:22,223 - Sunrisers Hyderabad logo is displayed
-2026-11-27 20:51:22,403 - Team verification failures: Chennai Super Kings - Missing championship year: 2010, Chennai Super Kings - Missing championship year: 2011, Chennai Super Kings - Missing championship year: 2018, Chennai Super Kings - Missing championship year: 2021, Chennai Super Kings - Missing championship year: 2023, Gujarat Titans - Missing championship year: 2022, Kolkata Knight Riders - Missing championship year: 2012, Kolkata Knight Riders - Missing championship year: 2014, Kolkata Knight Riders - Missing championship year: 2024, Mumbai Indians - Missing championship year: 2013, Mumbai Indians - Missing championship year: 2015, Mumbai Indians - Missing championship year: 2017, Mumbai Indians - Missing championship year: 2019, Mumbai Indians - Missing championship year: 2020, Rajasthan Royals - Missing championship year: 2008, Royal Challengers Bengaluru - Missing championship year: 2025, Sunrisers Hyderabad - Missing championship year: 2016
-2026-11-27 20:54:45,659 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 20:55:00,517 - Navigating to IPL homepage
-2026-11-27 20:55:00,517 - Scrolling to the bottom of the IPL homepage
-2026-11-27 20:55:00,794 - Verifying all footer sections
-2026-11-27 20:55:00,857 - All footer sections are displayed
-2026-11-27 20:55:11,799 - Navigating to IPL website
-2026-11-27 20:55:11,802 - Clicking on Teams tab
-2026-11-27 20:55:14,820 - Verifying all team logos and championship winning years
-2026-11-27 20:55:14,965 - Total team logos found: 10
-2026-11-27 20:55:14,967 - Verifying team: Chennai Super Kings
-2026-11-27 20:55:14,997 - Chennai Super Kings logo is displayed
-2026-11-27 20:55:17,454 - Team verification failures: Expected 1 team logos but found 10, Chennai Super Kings - Missing championship year: 2010, Chennai Super Kings - Missing championship year: 2011, Chennai Super Kings - Missing championship year: 2018, Chennai Super Kings - Missing championship year: 2021, Chennai Super Kings - Missing championship year: 2023
-2026-11-27 21:05:16,039 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:05:21,348 - Navigating to IPL homepage
-2026-11-27 21:05:21,363 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:05:21,400 - Verifying all footer sections
-2026-11-27 21:05:21,491 - All footer sections are displayed
-2026-11-27 21:05:25,528 - Navigating to IPL website
-2026-11-27 21:06:14,951 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:06:21,467 - Navigating to IPL homepage
-2026-11-27 21:06:21,483 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:06:21,515 - Verifying all footer sections
-2026-11-27 21:06:21,611 - All footer sections are displayed
-2026-11-27 21:06:26,303 - Navigating to IPL website
-2026-11-27 21:06:26,303 - Clicking on Teams tab
-2026-11-27 21:06:27,109 - Verifying all team logos and championship winning years
-2026-11-27 21:06:27,466 - Total team logos found: 10
-2026-11-27 21:06:27,469 - Verifying team: Chennai Super Kings
-2026-11-27 21:06:27,502 - Chennai Super Kings logo is displayed
-2026-11-27 21:06:27,810 - Chennai Super Kings card text: 
-2026-11-27 21:06:27,810 - Verifying team: Delhi Capitals
-2026-11-27 21:06:27,850 - Delhi Capitals logo is displayed
-2026-11-27 21:06:28,054 - Delhi Capitals card text: 
-2026-11-27 21:06:28,054 - Verifying team: Gujarat Titans
-2026-11-27 21:06:28,112 - Gujarat Titans logo is displayed
-2026-11-27 21:06:28,321 - Gujarat Titans card text: 
-2026-11-27 21:06:28,321 - Verifying team: Kolkata Knight Riders
-2026-11-27 21:06:28,371 - Kolkata Knight Riders logo is displayed
-2026-11-27 21:06:28,605 - Kolkata Knight Riders card text: 
-2026-11-27 21:06:28,605 - Verifying team: Lucknow Super Giants
-2026-11-27 21:06:28,649 - Lucknow Super Giants logo is displayed
-2026-11-27 21:06:28,852 - Lucknow Super Giants card text: 
-2026-11-27 21:06:28,854 - Verifying team: Mumbai Indians
-2026-11-27 21:06:28,884 - Mumbai Indians logo is displayed
-2026-11-27 21:06:29,103 - Mumbai Indians card text: 
-2026-11-27 21:06:29,103 - Verifying team: Punjab Kings
-2026-11-27 21:06:29,149 - Punjab Kings logo is displayed
-2026-11-27 21:06:29,353 - Punjab Kings card text: 
-2026-11-27 21:06:29,353 - Verifying team: Rajasthan Royals
-2026-11-27 21:06:29,416 - Rajasthan Royals logo is displayed
-2026-11-27 21:06:29,626 - Rajasthan Royals card text: 
-2026-11-27 21:06:29,626 - Verifying team: Royal Challengers Bengaluru
-2026-11-27 21:06:29,679 - Royal Challengers Bengaluru logo is displayed
-2026-11-27 21:06:29,881 - Royal Challengers Bengaluru card text: 
-2026-11-27 21:06:29,881 - Verifying team: Sunrisers Hyderabad
-2026-11-27 21:06:29,937 - Sunrisers Hyderabad logo is displayed
-2026-11-27 21:06:30,145 - Sunrisers Hyderabad card text: 
-2026-11-27 21:06:30,145 - All team logos verified successfully
-2026-11-27 21:13:34,889 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:13:40,175 - Navigating to IPL homepage
-2026-11-27 21:13:40,188 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:13:40,229 - Verifying all footer sections
-2026-11-27 21:13:40,342 - All footer sections are displayed
-2026-11-27 21:13:43,297 - Navigating to IPL website
-2026-11-27 21:13:43,305 - Clicking on Teams tab
-2026-11-27 21:13:44,439 - Verifying all team logos and championship winning years
-2026-11-27 21:13:44,806 - Total team logos found: 10
-2026-11-27 21:13:44,806 - Verifying team: Chennai Super Kings
-2026-11-27 21:13:44,842 - Chennai Super Kings logo is displayed
-2026-11-27 21:13:48,939 - Chennai Super Kings card text: TEXT: © IPL 2026. All rights reserved.
-HTML: <p class="font-bold">© IPL 2026. All rights reserved.</p>
-
-
-2026-11-27 21:13:48,939 - All team logos verified successfully
-2026-11-27 21:15:05,398 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:15:10,420 - Navigating to IPL homepage
-2026-11-27 21:15:10,434 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:15:10,464 - Verifying all footer sections
-2026-11-27 21:15:10,565 - All footer sections are displayed
-2026-11-27 21:15:13,447 - Navigating to IPL website
-2026-11-27 21:15:13,452 - Clicking on Teams tab
-2026-11-27 21:15:14,744 - Verifying all team logos and championship winning years
-2026-11-27 21:15:15,061 - Total team logos found: 10
-2026-11-27 21:15:15,061 - Verifying team: Chennai Super Kings
-2026-11-27 21:15:15,121 - Chennai Super Kings logo is displayed
-2026-11-27 21:15:17,427 - Chennai Super Kings card text: Chennai Super Kings
-2026-11-27 21:15:17,427 - All team logos verified successfully
-2026-11-27 21:19:44,279 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:19:49,271 - Navigating to IPL homepage
-2026-11-27 21:19:49,287 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:19:49,623 - Verifying all footer sections
-2026-11-27 21:19:49,730 - All footer sections are displayed
-2026-11-27 21:19:53,661 - Navigating to IPL website
-2026-11-27 21:19:53,665 - Clicking on Teams tab
-2026-11-27 21:19:54,441 - Verifying all team logos and championship winning years
-2026-11-27 21:19:54,733 - Total team logos found: 10
-2026-11-27 21:19:54,735 - Verifying team: Chennai Super Kings
-2026-11-27 21:19:54,785 - Chennai Super Kings logo is displayed
-2026-11-27 21:20:05,121 - Error verifying team: Chennai Super Kings
-org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.cssSelector: a[data-testid='team-link-chennai-super-kings'] to be clickable, but the element was not visible.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: '4.40.0', revision: 'b3333f1'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.38, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50813}, goog:processID: 1112, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50813/devtoo..., se:cdpVersion: 158.0.8127.38, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 7f4063019d1fe4495d95f370241c3d19
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84) ~[selenium-support-4.40.0.jar:?]
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231) ~[selenium-support-4.40.0.jar:?]
-	at pages.TeamPage.inspectTeamDetailsPage(TeamPage.java:152) ~[classes/:?]
-	at stepdefinitions.TeamSteps.verifyTeamDetails(TeamSteps.java:83) ~[test-classes/:?]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
-	at io.cucumber.java.Invoker.doInvoke(Invoker.java:66) ~[cucumber-java-7.27.0.jar:7.27.0]
-	at io.cucumber.java.Invoker.invoke(Invoker.java:24) ~[cucumber-java-7.27.0.jar:7.27.0]
-	at io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:47) ~[cucumber-java-7.27.0.jar:7.27.0]
-	at io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29) ~[cucumber-java-7.27.0.jar:7.27.0]
-	at io.cucumber.core.runner.CoreStepDefinition.execute(CoreStepDefinition.java:66) ~[cucumber-core-7.27.0.jar:7.27.0]
-	at io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:62) ~[cucumber-core-7.27.0.jar:7.27.0]
-	at io.cucumber.core.runner.ExecutionMode$1.execute(ExecutionMode.java:10) ~[cucumber-core-7.27.0.jar:7.27.0]
-	at io.cucumber.core.runner.TestStep.executeStep(TestStep.java:81) ~[cucumber-core-7.27.0.jar:7.27.0]
-	at io.cucumber.core.runner.TestStep.run(TestStep.java:53) ~[cucumber-core-7.27.0.jar:7.27.0]
-	at io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:51) ~[cucumber-core-7.27.0.jar:7.27.0]
-	at io.cucumber.core.runner.TestCase.run(TestCase.java:86) ~[cucumber-core-7.27.0.jar:7.27.0]
-	at io.cucumber.core.runner.Runner.runPickle(Runner.java:77) ~[cucumber-core-7.27.0.jar:7.27.0]
-	at io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$1(TestNGCucumberRunner.java:135) ~[cucumber-testng-7.27.0.jar:7.27.0]
-	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:136) ~[cucumber-core-7.27.0.jar:7.27.0]
-	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23) ~[cucumber-core-7.27.0.jar:7.27.0]
-	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:136) ~[cucumber-core-7.27.0.jar:7.27.0]
-	at io.cucumber.testng.TestNGCucumberRunner.runScenario(TestNGCucumberRunner.java:132) ~[cucumber-testng-7.27.0.jar:7.27.0]
-	at io.cucumber.testng.AbstractTestNGCucumberTests.runScenario(AbstractTestNGCucumberTests.java:35) ~[cucumber-testng-7.27.0.jar:7.27.0]
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141) ~[testng-7.12.0.jar:7.12.0]
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697) ~[testng-7.12.0.jar:7.12.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230) ~[testng-7.12.0.jar:7.12.0]
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63) ~[testng-7.12.0.jar:7.12.0]
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005) ~[testng-7.12.0.jar:7.12.0]
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203) ~[testng-7.12.0.jar:7.12.0]
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154) ~[testng-7.12.0.jar:7.12.0]
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134) ~[testng-7.12.0.jar:7.12.0]
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596) [?:?]
-	at org.testng.TestRunner.privateRun(TestRunner.java:744) [testng-7.12.0.jar:7.12.0]
-	at org.testng.TestRunner.run(TestRunner.java:616) [testng-7.12.0.jar:7.12.0]
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421) [testng-7.12.0.jar:7.12.0]
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413) [testng-7.12.0.jar:7.12.0]
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373) [testng-7.12.0.jar:7.12.0]
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312) [testng-7.12.0.jar:7.12.0]
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52) [testng-7.12.0.jar:7.12.0]
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95) [testng-7.12.0.jar:7.12.0]
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274) [testng-7.12.0.jar:7.12.0]
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208) [testng-7.12.0.jar:7.12.0]
-	at org.testng.TestNG.runSuites(TestNG.java:1112) [testng-7.12.0.jar:7.12.0]
-	at org.testng.TestNG.run(TestNG.java:1079) [testng-7.12.0.jar:7.12.0]
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293) [testng-remote.jar:?]
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91) [testng-remote.jar:?]
-2026-11-27 21:20:05,143 - Team verification failures: Chennai Super Kings - Expected condition failed: waiting for element found by By.cssSelector: a[data-testid='team-link-chennai-super-kings'] to be clickable, but the element was not visible.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: '4.40.0', revision: 'b3333f1'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.38, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\WINDOWS\SystemTemp\scope...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50813}, goog:processID: 1112, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50813/devtoo..., se:cdpVersion: 158.0.8127.38, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 7f4063019d1fe4495d95f370241c3d19
-2026-11-27 21:21:22,811 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:21:28,218 - Navigating to IPL homepage
-2026-11-27 21:21:28,233 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:21:28,268 - Verifying all footer sections
-2026-11-27 21:21:28,434 - All footer sections are displayed
-2026-11-27 21:21:31,929 - Navigating to IPL website
-2026-11-27 21:21:31,932 - Clicking on Teams tab
-2026-11-27 21:21:32,715 - Verifying all team logos and championship winning years
-2026-11-27 21:21:33,037 - Total team logos found: 10
-2026-11-27 21:21:33,037 - Verifying team: Chennai Super Kings
-2026-11-27 21:21:33,081 - Chennai Super Kings logo is displayed
-2026-11-27 21:21:33,558 - Team logo verification completed successfully
-2026-11-27 21:23:44,080 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:23:48,882 - Navigating to IPL homepage
-2026-11-27 21:23:48,899 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:23:48,935 - Verifying all footer sections
-2026-11-27 21:23:49,031 - All footer sections are displayed
-2026-11-27 21:23:52,484 - Navigating to IPL website
-2026-11-27 21:23:52,493 - Clicking on Teams tab
-2026-11-27 21:23:53,224 - Verifying all team logos and championship winning years
-2026-11-27 21:23:53,540 - Total team logos found: 10
-2026-11-27 21:23:53,540 - Verifying team: Chennai Super Kings
-2026-11-27 21:23:53,587 - Chennai Super Kings logo is displayed
-2026-11-27 21:23:54,492 - Chennai Super Kings - Championship year verified: 2010
-2026-11-27 21:23:54,494 - Chennai Super Kings - Championship year verified: 2011
-2026-11-27 21:23:54,494 - Chennai Super Kings - Championship year verified: 2018
-2026-11-27 21:23:54,494 - Chennai Super Kings - Championship year verified: 2021
-2026-11-27 21:23:54,494 - Chennai Super Kings - Championship year verified: 2023
-2026-11-27 21:23:54,494 - All team logos and championship years verified successfully
-2026-11-27 21:25:11,842 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:25:17,154 - Navigating to IPL homepage
-2026-11-27 21:25:17,171 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:25:17,210 - Verifying all footer sections
-2026-11-27 21:25:17,298 - All footer sections are displayed
-2026-11-27 21:25:21,135 - Navigating to IPL website
-2026-11-27 21:25:21,143 - Clicking on Teams tab
-2026-11-27 21:25:21,872 - Verifying all team logos and championship winning years
-2026-11-27 21:25:22,230 - Total team logos found: 10
-2026-11-27 21:25:22,230 - Verifying team: Chennai Super Kings
-2026-11-27 21:25:22,277 - Chennai Super Kings logo is displayed
-2026-11-27 21:25:23,185 - Chennai Super Kings - Championship year verified: 2010
-2026-11-27 21:25:23,185 - Chennai Super Kings - Championship year verified: 2011
-2026-11-27 21:25:23,185 - Chennai Super Kings - Championship year verified: 2018
-2026-11-27 21:25:23,185 - Chennai Super Kings - Championship year verified: 2021
-2026-11-27 21:25:23,185 - Chennai Super Kings - Championship year verified: 2023
-2026-11-27 21:25:23,185 - Verifying team: Delhi Capitals
-2026-11-27 21:25:23,241 - Delhi Capitals logo is displayed
-2026-11-27 21:25:23,675 - Verifying team: Gujarat Titans
-2026-11-27 21:25:23,734 - Gujarat Titans logo is displayed
-2026-11-27 21:25:24,097 - Gujarat Titans - Championship year verified: 2022
-2026-11-27 21:25:24,097 - Verifying team: Kolkata Knight Riders
-2026-11-27 21:25:24,160 - Kolkata Knight Riders logo is displayed
-2026-11-27 21:25:24,524 - Kolkata Knight Riders - Championship year verified: 2012
-2026-11-27 21:25:24,524 - Kolkata Knight Riders - Championship year verified: 2014
-2026-11-27 21:25:24,524 - Kolkata Knight Riders - Championship year verified: 2024
-2026-11-27 21:25:24,524 - Verifying team: Lucknow Super Giants
-2026-11-27 21:25:24,585 - Lucknow Super Giants logo is displayed
-2026-11-27 21:25:24,943 - Verifying team: Mumbai Indians
-2026-11-27 21:25:25,002 - Mumbai Indians logo is displayed
-2026-11-27 21:25:25,402 - Mumbai Indians - Championship year verified: 2013
-2026-11-27 21:25:25,402 - Mumbai Indians - Championship year verified: 2015
-2026-11-27 21:25:25,402 - Mumbai Indians - Championship year verified: 2017
-2026-11-27 21:25:25,402 - Mumbai Indians - Championship year verified: 2019
-2026-11-27 21:25:25,402 - Mumbai Indians - Championship year verified: 2020
-2026-11-27 21:25:25,402 - Verifying team: Punjab Kings
-2026-11-27 21:25:25,460 - Punjab Kings logo is displayed
-2026-11-27 21:25:25,810 - Verifying team: Rajasthan Royals
-2026-11-27 21:25:25,865 - Rajasthan Royals logo is displayed
-2026-11-27 21:25:26,234 - Rajasthan Royals - Championship year verified: 2008
-2026-11-27 21:25:26,234 - Verifying team: Royal Challengers Bengaluru
-2026-11-27 21:25:26,277 - Royal Challengers Bengaluru logo is displayed
-2026-11-27 21:25:26,685 - Royal Challengers Bengaluru - Championship year verified: 2025
-2026-11-27 21:25:26,685 - Verifying team: Sunrisers Hyderabad
-2026-11-27 21:25:26,729 - Sunrisers Hyderabad logo is displayed
-2026-11-27 21:25:27,096 - Sunrisers Hyderabad - Championship year verified: 2016
-2026-11-27 21:25:27,099 - All team logos and championship years verified successfully
-2026-11-27 21:41:47,510 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:42:00,211 - Navigating to IPL homepage
-2026-11-27 21:42:00,226 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:42:00,246 - Verifying all footer sections
-2026-11-27 21:42:00,341 - All footer sections are displayed
-2026-11-27 21:42:08,415 - Navigating to IPL website
-2026-11-27 21:42:08,423 - Clicking on Teams tab
-2026-11-27 21:42:09,356 - Verifying all team logos and championship winning years
-2026-11-27 21:42:09,706 - Total team logos found: 10
-2026-11-27 21:42:09,706 - Verifying team: Chennai Super Kings
-2026-11-27 21:42:09,817 - Chennai Super Kings logo is displayed
-2026-11-27 21:42:10,415 - Chennai Super Kings - Championship year verified: 2010
-2026-11-27 21:42:10,415 - Chennai Super Kings - Championship year verified: 2011
-2026-11-27 21:42:10,417 - Chennai Super Kings - Championship year verified: 2018
-2026-11-27 21:42:10,417 - Chennai Super Kings - Championship year verified: 2021
-2026-11-27 21:42:10,417 - Chennai Super Kings - Championship year verified: 2023
-2026-11-27 21:42:10,417 - Verifying team: Delhi Capitals
-2026-11-27 21:42:10,472 - Delhi Capitals logo is displayed
-2026-11-27 21:42:10,963 - Verifying team: Gujarat Titans
-2026-11-27 21:42:11,023 - Gujarat Titans logo is displayed
-2026-11-27 21:42:11,389 - Gujarat Titans - Championship year verified: 2022
-2026-11-27 21:42:11,389 - Verifying team: Kolkata Knight Riders
-2026-11-27 21:42:11,440 - Kolkata Knight Riders logo is displayed
-2026-11-27 21:42:11,897 - Kolkata Knight Riders - Championship year verified: 2012
-2026-11-27 21:42:11,897 - Kolkata Knight Riders - Championship year verified: 2014
-2026-11-27 21:42:11,897 - Kolkata Knight Riders - Championship year verified: 2024
-2026-11-27 21:42:11,897 - Verifying team: Lucknow Super Giants
-2026-11-27 21:42:11,955 - Lucknow Super Giants logo is displayed
-2026-11-27 21:42:12,360 - Verifying team: Mumbai Indians
-2026-11-27 21:42:12,409 - Mumbai Indians logo is displayed
-2026-11-27 21:42:12,806 - Mumbai Indians - Championship year verified: 2013
-2026-11-27 21:42:12,812 - Mumbai Indians - Championship year verified: 2015
-2026-11-27 21:42:12,812 - Mumbai Indians - Championship year verified: 2017
-2026-11-27 21:42:12,812 - Mumbai Indians - Championship year verified: 2019
-2026-11-27 21:42:12,812 - Mumbai Indians - Championship year verified: 2020
-2026-11-27 21:42:12,812 - Verifying team: Punjab Kings
-2026-11-27 21:42:12,852 - Punjab Kings logo is displayed
-2026-11-27 21:42:13,223 - Verifying team: Rajasthan Royals
-2026-11-27 21:42:13,270 - Rajasthan Royals logo is displayed
-2026-11-27 21:42:13,706 - Rajasthan Royals - Championship year verified: 2008
-2026-11-27 21:42:13,706 - Verifying team: Royal Challengers Bengaluru
-2026-11-27 21:42:13,756 - Royal Challengers Bengaluru logo is displayed
-2026-11-27 21:42:14,131 - Royal Challengers Bengaluru - Championship year verified: 2025
-2026-11-27 21:42:14,131 - Verifying team: Sunrisers Hyderabad
-2026-11-27 21:42:14,180 - Sunrisers Hyderabad logo is displayed
-2026-11-27 21:42:14,556 - Sunrisers Hyderabad - Championship year verified: 2016
-2026-11-27 21:42:14,556 - All team logos and championship years verified successfully
-2026-11-27 21:42:41,115 - Navigating to IPL website
-2026-11-27 21:42:45,930 - Opening Points Table page
-2026-11-27 21:44:25,415 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:44:35,657 - Navigating to IPL homepage
-2026-11-27 21:44:35,672 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:44:35,705 - Verifying all footer sections
-2026-11-27 21:44:35,801 - All footer sections are displayed
-2026-11-27 21:44:41,301 - Navigating to IPL website
-2026-11-27 21:44:41,310 - Clicking on Teams tab
-2026-11-27 21:44:42,596 - Verifying all team logos and championship winning years
-2026-11-27 21:44:42,959 - Total team logos found: 10
-2026-11-27 21:44:42,959 - Verifying team: Chennai Super Kings
-2026-11-27 21:44:43,002 - Chennai Super Kings logo is displayed
-2026-11-27 21:44:43,924 - Chennai Super Kings - Championship year verified: 2010
-2026-11-27 21:44:43,924 - Chennai Super Kings - Championship year verified: 2011
-2026-11-27 21:44:43,924 - Chennai Super Kings - Championship year verified: 2018
-2026-11-27 21:44:43,924 - Chennai Super Kings - Championship year verified: 2021
-2026-11-27 21:44:43,924 - Chennai Super Kings - Championship year verified: 2023
-2026-11-27 21:44:43,924 - Verifying team: Delhi Capitals
-2026-11-27 21:44:43,981 - Delhi Capitals logo is displayed
-2026-11-27 21:44:44,355 - Verifying team: Gujarat Titans
-2026-11-27 21:44:44,404 - Gujarat Titans logo is displayed
-2026-11-27 21:44:44,781 - Gujarat Titans - Championship year verified: 2022
-2026-11-27 21:44:44,781 - Verifying team: Kolkata Knight Riders
-2026-11-27 21:44:44,880 - Kolkata Knight Riders logo is displayed
-2026-11-27 21:44:45,261 - Kolkata Knight Riders - Championship year verified: 2012
-2026-11-27 21:44:45,261 - Kolkata Knight Riders - Championship year verified: 2014
-2026-11-27 21:44:45,261 - Kolkata Knight Riders - Championship year verified: 2024
-2026-11-27 21:44:45,261 - Verifying team: Lucknow Super Giants
-2026-11-27 21:44:45,312 - Lucknow Super Giants logo is displayed
-2026-11-27 21:44:45,653 - Verifying team: Mumbai Indians
-2026-11-27 21:44:45,693 - Mumbai Indians logo is displayed
-2026-11-27 21:44:46,036 - Mumbai Indians - Championship year verified: 2013
-2026-11-27 21:44:46,036 - Mumbai Indians - Championship year verified: 2015
-2026-11-27 21:44:46,036 - Mumbai Indians - Championship year verified: 2017
-2026-11-27 21:44:46,036 - Mumbai Indians - Championship year verified: 2019
-2026-11-27 21:44:46,036 - Mumbai Indians - Championship year verified: 2020
-2026-11-27 21:44:46,036 - Verifying team: Punjab Kings
-2026-11-27 21:44:46,087 - Punjab Kings logo is displayed
-2026-11-27 21:44:46,455 - Verifying team: Rajasthan Royals
-2026-11-27 21:44:46,502 - Rajasthan Royals logo is displayed
-2026-11-27 21:44:46,891 - Rajasthan Royals - Championship year verified: 2008
-2026-11-27 21:44:46,891 - Verifying team: Royal Challengers Bengaluru
-2026-11-27 21:44:46,947 - Royal Challengers Bengaluru logo is displayed
-2026-11-27 21:44:47,326 - Royal Challengers Bengaluru - Championship year verified: 2025
-2026-11-27 21:44:47,326 - Verifying team: Sunrisers Hyderabad
-2026-11-27 21:44:47,370 - Sunrisers Hyderabad logo is displayed
-2026-11-27 21:44:47,733 - Sunrisers Hyderabad - Championship year verified: 2016
-2026-11-27 21:44:47,736 - All team logos and championship years verified successfully
-2026-11-27 21:44:54,995 - Navigating to IPL website
-2026-11-27 21:44:54,995 - Opening Points Table page
-2026-11-27 21:44:56,987 - Verifying rank 1 team details
-2026-11-27 21:47:37,600 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:47:45,090 - Navigating to IPL homepage
-2026-11-27 21:47:45,099 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:47:45,141 - Verifying all footer sections
-2026-11-27 21:47:45,228 - All footer sections are displayed
-2026-11-27 21:47:51,515 - Navigating to IPL website
-2026-11-27 21:47:51,521 - Clicking on Teams tab
-2026-11-27 21:47:52,700 - Verifying all team logos and championship winning years
-2026-11-27 21:47:53,053 - Total team logos found: 10
-2026-11-27 21:47:53,053 - Verifying team: Chennai Super Kings
-2026-11-27 21:47:53,108 - Chennai Super Kings logo is displayed
-2026-11-27 21:47:53,979 - Chennai Super Kings - Championship year verified: 2010
-2026-11-27 21:47:53,979 - Chennai Super Kings - Championship year verified: 2011
-2026-11-27 21:47:53,979 - Chennai Super Kings - Championship year verified: 2018
-2026-11-27 21:47:53,979 - Chennai Super Kings - Championship year verified: 2021
-2026-11-27 21:47:53,979 - Chennai Super Kings - Championship year verified: 2023
-2026-11-27 21:47:53,979 - Verifying team: Delhi Capitals
-2026-11-27 21:47:54,036 - Delhi Capitals logo is displayed
-2026-11-27 21:47:54,446 - Verifying team: Gujarat Titans
-2026-11-27 21:47:54,494 - Gujarat Titans logo is displayed
-2026-11-27 21:47:54,903 - Gujarat Titans - Championship year verified: 2022
-2026-11-27 21:47:54,903 - Verifying team: Kolkata Knight Riders
-2026-11-27 21:47:54,956 - Kolkata Knight Riders logo is displayed
-2026-11-27 21:47:55,346 - Kolkata Knight Riders - Championship year verified: 2012
-2026-11-27 21:47:55,346 - Kolkata Knight Riders - Championship year verified: 2014
-2026-11-27 21:47:55,346 - Kolkata Knight Riders - Championship year verified: 2024
-2026-11-27 21:47:55,346 - Verifying team: Lucknow Super Giants
-2026-11-27 21:47:55,396 - Lucknow Super Giants logo is displayed
-2026-11-27 21:47:55,751 - Verifying team: Mumbai Indians
-2026-11-27 21:47:55,793 - Mumbai Indians logo is displayed
-2026-11-27 21:47:56,185 - Mumbai Indians - Championship year verified: 2013
-2026-11-27 21:47:56,185 - Mumbai Indians - Championship year verified: 2015
-2026-11-27 21:47:56,187 - Mumbai Indians - Championship year verified: 2017
-2026-11-27 21:47:56,187 - Mumbai Indians - Championship year verified: 2019
-2026-11-27 21:47:56,187 - Mumbai Indians - Championship year verified: 2020
-2026-11-27 21:47:56,187 - Verifying team: Punjab Kings
-2026-11-27 21:47:56,242 - Punjab Kings logo is displayed
-2026-11-27 21:47:56,579 - Verifying team: Rajasthan Royals
-2026-11-27 21:47:56,615 - Rajasthan Royals logo is displayed
-2026-11-27 21:47:56,992 - Rajasthan Royals - Championship year verified: 2008
-2026-11-27 21:47:56,996 - Verifying team: Royal Challengers Bengaluru
-2026-11-27 21:47:57,041 - Royal Challengers Bengaluru logo is displayed
-2026-11-27 21:47:57,395 - Royal Challengers Bengaluru - Championship year verified: 2025
-2026-11-27 21:47:57,395 - Verifying team: Sunrisers Hyderabad
-2026-11-27 21:47:57,445 - Sunrisers Hyderabad logo is displayed
-2026-11-27 21:47:57,775 - Sunrisers Hyderabad - Championship year verified: 2016
-2026-11-27 21:47:57,775 - All team logos and championship years verified successfully
-2026-11-27 21:48:04,035 - Navigating to IPL website
-2026-11-27 21:48:04,037 - Opening Points Table page
-2026-11-27 21:53:30,428 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:53:36,226 - Navigating to IPL homepage
-2026-11-27 21:53:36,237 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:53:36,284 - Verifying all footer sections
-2026-11-27 21:53:36,487 - All footer sections are displayed
-2026-11-27 21:53:40,363 - Navigating to IPL website
-2026-11-27 21:53:40,369 - Clicking on Teams tab
-2026-11-27 21:53:41,191 - Verifying all team logos and championship winning years
-2026-11-27 21:53:41,484 - Total team logos found: 10
-2026-11-27 21:53:41,484 - Verifying team: Chennai Super Kings
-2026-11-27 21:53:41,531 - Chennai Super Kings logo is displayed
-2026-11-27 21:53:42,138 - Chennai Super Kings - Championship year verified: 2010
-2026-11-27 21:53:42,138 - Chennai Super Kings - Championship year verified: 2011
-2026-11-27 21:53:42,138 - Chennai Super Kings - Championship year verified: 2018
-2026-11-27 21:53:42,138 - Chennai Super Kings - Championship year verified: 2021
-2026-11-27 21:53:42,138 - Chennai Super Kings - Championship year verified: 2023
-2026-11-27 21:53:42,138 - Verifying team: Delhi Capitals
-2026-11-27 21:53:42,209 - Delhi Capitals logo is displayed
-2026-11-27 21:53:42,735 - Verifying team: Gujarat Titans
-2026-11-27 21:53:42,786 - Gujarat Titans logo is displayed
-2026-11-27 21:53:43,143 - Gujarat Titans - Championship year verified: 2022
-2026-11-27 21:53:43,143 - Verifying team: Kolkata Knight Riders
-2026-11-27 21:53:43,203 - Kolkata Knight Riders logo is displayed
-2026-11-27 21:53:43,607 - Kolkata Knight Riders - Championship year verified: 2012
-2026-11-27 21:53:43,607 - Kolkata Knight Riders - Championship year verified: 2014
-2026-11-27 21:53:43,607 - Kolkata Knight Riders - Championship year verified: 2024
-2026-11-27 21:53:43,607 - Verifying team: Lucknow Super Giants
-2026-11-27 21:53:43,659 - Lucknow Super Giants logo is displayed
-2026-11-27 21:53:44,028 - Verifying team: Mumbai Indians
-2026-11-27 21:53:44,079 - Mumbai Indians logo is displayed
-2026-11-27 21:53:44,492 - Mumbai Indians - Championship year verified: 2013
-2026-11-27 21:53:44,492 - Mumbai Indians - Championship year verified: 2015
-2026-11-27 21:53:44,492 - Mumbai Indians - Championship year verified: 2017
-2026-11-27 21:53:44,492 - Mumbai Indians - Championship year verified: 2019
-2026-11-27 21:53:44,492 - Mumbai Indians - Championship year verified: 2020
-2026-11-27 21:53:44,492 - Verifying team: Punjab Kings
-2026-11-27 21:53:44,540 - Punjab Kings logo is displayed
-2026-11-27 21:53:44,916 - Verifying team: Rajasthan Royals
-2026-11-27 21:53:44,961 - Rajasthan Royals logo is displayed
-2026-11-27 21:53:45,330 - Rajasthan Royals - Championship year verified: 2008
-2026-11-27 21:53:45,330 - Verifying team: Royal Challengers Bengaluru
-2026-11-27 21:53:45,392 - Royal Challengers Bengaluru logo is displayed
-2026-11-27 21:53:45,712 - Royal Challengers Bengaluru - Championship year verified: 2025
-2026-11-27 21:53:45,712 - Verifying team: Sunrisers Hyderabad
-2026-11-27 21:53:45,767 - Sunrisers Hyderabad logo is displayed
-2026-11-27 21:53:46,179 - Sunrisers Hyderabad - Championship year verified: 2016
-2026-11-27 21:53:46,179 - All team logos and championship years verified successfully
-2026-11-27 21:53:50,213 - Navigating to IPL website
-2026-11-27 21:53:50,218 - Opening Points Table page
-2026-11-27 21:55:14,677 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:55:20,381 - Navigating to IPL homepage
-2026-11-27 21:55:20,396 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:55:20,433 - Verifying all footer sections
-2026-11-27 21:55:20,534 - All footer sections are displayed
-2026-11-27 21:55:24,398 - Navigating to IPL website
-2026-11-27 21:55:24,403 - Clicking on Teams tab
-2026-11-27 21:55:25,201 - Verifying all team logos and championship winning years
-2026-11-27 21:55:25,524 - Total team logos found: 10
-2026-11-27 21:55:25,531 - Verifying team: Chennai Super Kings
-2026-11-27 21:55:25,576 - Chennai Super Kings logo is displayed
-2026-11-27 21:55:26,495 - Chennai Super Kings - Championship year verified: 2010
-2026-11-27 21:55:26,500 - Chennai Super Kings - Championship year verified: 2011
-2026-11-27 21:55:26,500 - Chennai Super Kings - Championship year verified: 2018
-2026-11-27 21:55:26,500 - Chennai Super Kings - Championship year verified: 2021
-2026-11-27 21:55:26,500 - Chennai Super Kings - Championship year verified: 2023
-2026-11-27 21:55:26,500 - Verifying team: Delhi Capitals
-2026-11-27 21:55:26,546 - Delhi Capitals logo is displayed
-2026-11-27 21:55:26,992 - Verifying team: Gujarat Titans
-2026-11-27 21:55:27,049 - Gujarat Titans logo is displayed
-2026-11-27 21:55:27,399 - Gujarat Titans - Championship year verified: 2022
-2026-11-27 21:55:27,399 - Verifying team: Kolkata Knight Riders
-2026-11-27 21:55:27,450 - Kolkata Knight Riders logo is displayed
-2026-11-27 21:55:27,821 - Kolkata Knight Riders - Championship year verified: 2012
-2026-11-27 21:55:27,821 - Kolkata Knight Riders - Championship year verified: 2014
-2026-11-27 21:55:27,821 - Kolkata Knight Riders - Championship year verified: 2024
-2026-11-27 21:55:27,821 - Verifying team: Lucknow Super Giants
-2026-11-27 21:55:27,879 - Lucknow Super Giants logo is displayed
-2026-11-27 21:55:28,246 - Verifying team: Mumbai Indians
-2026-11-27 21:55:28,296 - Mumbai Indians logo is displayed
-2026-11-27 21:55:28,663 - Mumbai Indians - Championship year verified: 2013
-2026-11-27 21:55:28,663 - Mumbai Indians - Championship year verified: 2015
-2026-11-27 21:55:28,663 - Mumbai Indians - Championship year verified: 2017
-2026-11-27 21:55:28,663 - Mumbai Indians - Championship year verified: 2019
-2026-11-27 21:55:28,663 - Mumbai Indians - Championship year verified: 2020
-2026-11-27 21:55:28,663 - Verifying team: Punjab Kings
-2026-11-27 21:55:28,720 - Punjab Kings logo is displayed
-2026-11-27 21:55:29,118 - Verifying team: Rajasthan Royals
-2026-11-27 21:55:29,162 - Rajasthan Royals logo is displayed
-2026-11-27 21:55:29,544 - Rajasthan Royals - Championship year verified: 2008
-2026-11-27 21:55:29,544 - Verifying team: Royal Challengers Bengaluru
-2026-11-27 21:55:29,595 - Royal Challengers Bengaluru logo is displayed
-2026-11-27 21:55:29,992 - Royal Challengers Bengaluru - Championship year verified: 2025
-2026-11-27 21:55:29,992 - Verifying team: Sunrisers Hyderabad
-2026-11-27 21:55:30,029 - Sunrisers Hyderabad logo is displayed
-2026-11-27 21:55:30,391 - Sunrisers Hyderabad - Championship year verified: 2016
-2026-11-27 21:55:30,391 - All team logos and championship years verified successfully
-2026-11-27 21:55:33,920 - Navigating to IPL website
-2026-11-27 21:55:33,922 - Opening Points Table page
-2026-11-27 21:55:34,754 - Verifying rank 1 team details
-2026-11-27 21:56:32,803 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:56:37,332 - Navigating to IPL homepage
-2026-11-27 21:56:37,348 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:56:37,372 - Verifying all footer sections
-2026-11-27 21:56:37,558 - All footer sections are displayed
-2026-11-27 21:56:40,132 - Navigating to IPL website
-2026-11-27 21:56:40,147 - Clicking on Teams tab
-2026-11-27 21:56:41,471 - Verifying all team logos and championship winning years
-2026-11-27 21:56:41,792 - Total team logos found: 10
-2026-11-27 21:56:41,792 - Verifying team: Chennai Super Kings
-2026-11-27 21:56:41,832 - Chennai Super Kings logo is displayed
-2026-11-27 21:56:42,725 - Chennai Super Kings - Championship year verified: 2010
-2026-11-27 21:56:42,725 - Chennai Super Kings - Championship year verified: 2011
-2026-11-27 21:56:42,725 - Chennai Super Kings - Championship year verified: 2018
-2026-11-27 21:56:42,725 - Chennai Super Kings - Championship year verified: 2021
-2026-11-27 21:56:42,725 - Chennai Super Kings - Championship year verified: 2023
-2026-11-27 21:56:42,725 - Verifying team: Delhi Capitals
-2026-11-27 21:56:42,788 - Delhi Capitals logo is displayed
-2026-11-27 21:56:43,182 - Verifying team: Gujarat Titans
-2026-11-27 21:56:43,238 - Gujarat Titans logo is displayed
-2026-11-27 21:56:43,632 - Gujarat Titans - Championship year verified: 2022
-2026-11-27 21:56:43,632 - Verifying team: Kolkata Knight Riders
-2026-11-27 21:56:43,693 - Kolkata Knight Riders logo is displayed
-2026-11-27 21:56:44,038 - Kolkata Knight Riders - Championship year verified: 2012
-2026-11-27 21:56:44,038 - Kolkata Knight Riders - Championship year verified: 2014
-2026-11-27 21:56:44,038 - Kolkata Knight Riders - Championship year verified: 2024
-2026-11-27 21:56:44,038 - Verifying team: Lucknow Super Giants
-2026-11-27 21:56:44,104 - Lucknow Super Giants logo is displayed
-2026-11-27 21:56:44,452 - Verifying team: Mumbai Indians
-2026-11-27 21:56:44,508 - Mumbai Indians logo is displayed
-2026-11-27 21:56:44,852 - Mumbai Indians - Championship year verified: 2013
-2026-11-27 21:56:44,852 - Mumbai Indians - Championship year verified: 2015
-2026-11-27 21:56:44,852 - Mumbai Indians - Championship year verified: 2017
-2026-11-27 21:56:44,852 - Mumbai Indians - Championship year verified: 2019
-2026-11-27 21:56:44,852 - Mumbai Indians - Championship year verified: 2020
-2026-11-27 21:56:44,852 - Verifying team: Punjab Kings
-2026-11-27 21:56:44,911 - Punjab Kings logo is displayed
-2026-11-27 21:56:45,285 - Verifying team: Rajasthan Royals
-2026-11-27 21:56:45,344 - Rajasthan Royals logo is displayed
-2026-11-27 21:56:45,717 - Rajasthan Royals - Championship year verified: 2008
-2026-11-27 21:56:45,717 - Verifying team: Royal Challengers Bengaluru
-2026-11-27 21:56:45,779 - Royal Challengers Bengaluru logo is displayed
-2026-11-27 21:56:46,152 - Royal Challengers Bengaluru - Championship year verified: 2025
-2026-11-27 21:56:46,152 - Verifying team: Sunrisers Hyderabad
-2026-11-27 21:56:46,204 - Sunrisers Hyderabad logo is displayed
-2026-11-27 21:56:46,574 - Sunrisers Hyderabad - Championship year verified: 2016
-2026-11-27 21:56:46,574 - All team logos and championship years verified successfully
-2026-11-27 21:56:50,155 - Navigating to IPL website
-2026-11-27 21:56:50,159 - Opening Points Table page
-2026-11-27 21:59:04,676 - [TestNG] Running:
-  D:\eclipse_folder\webAtomationTesting\master-testng.xml
-
-2026-11-27 21:59:09,480 - Navigating to IPL homepage
-2026-11-27 21:59:09,513 - Scrolling to the bottom of the IPL homepage
-2026-11-27 21:59:09,536 - Verifying all footer sections
-2026-11-27 21:59:10,348 - All footer sections are displayed
-2026-11-27 21:59:13,033 - Navigating to IPL website
-2026-11-27 21:59:13,039 - Clicking on Teams tab
-2026-11-27 21:59:14,716 - Verifying all team logos and championship winning years
-2026-11-27 21:59:15,131 - Total team logos found: 10
-2026-11-27 21:59:15,131 - Verifying team: Chennai Super Kings
-2026-11-27 21:59:15,200 - Chennai Super Kings logo is displayed
-2026-11-27 21:59:16,876 - Chennai Super Kings - Championship year verified: 2010
-2026-11-27 21:59:16,878 - Chennai Super Kings - Championship year verified: 2011
-2026-11-27 21:59:16,878 - Chennai Super Kings - Championship year verified: 2018
-2026-11-27 21:59:16,878 - Chennai Super Kings - Championship year verified: 2021
-2026-11-27 21:59:16,878 - Chennai Super Kings - Championship year verified: 2023
-2026-11-27 21:59:16,878 - Verifying team: Delhi Capitals
-2026-11-27 21:59:16,950 - Delhi Capitals logo is displayed
-2026-11-27 21:59:18,199 - Verifying team: Gujarat Titans
-2026-11-27 21:59:18,274 - Gujarat Titans logo is displayed
-2026-11-27 21:59:19,141 - Gujarat Titans - Championship year verified: 2022
-2026-11-27 21:59:19,141 - Verifying team: Kolkata Knight Riders
-2026-11-27 21:59:19,217 - Kolkata Knight Riders logo is displayed
-2026-11-27 21:59:20,091 - Kolkata Knight Riders - Championship year verified: 2012
-2026-11-27 21:59:20,091 - Kolkata Knight Riders - Championship year verified: 2014
-2026-11-27 21:59:20,091 - Kolkata Knight Riders - Championship year verified: 2024
-2026-11-27 21:59:20,091 - Verifying team: Lucknow Super Giants
-2026-11-27 21:59:20,164 - Lucknow Super Giants logo is displayed
-2026-11-27 21:59:21,024 - Verifying team: Mumbai Indians
-2026-11-27 21:59:21,081 - Mumbai Indians logo is displayed
-2026-11-27 21:59:21,940 - Mumbai Indians - Championship year verified: 2013
-2026-11-27 21:59:21,940 - Mumbai Indians - Championship year verified: 2015
-2026-11-27 21:59:21,940 - Mumbai Indians - Championship year verified: 2017
-2026-11-27 21:59:21,940 - Mumbai Indians - Championship year verified: 2019
-2026-11-27 21:59:21,940 - Mumbai Indians - Championship year verified: 2020
-2026-11-27 21:59:21,940 - Verifying team: Punjab Kings
-2026-11-27 21:59:22,019 - Punjab Kings logo is displayed
-2026-11-27 21:59:22,890 - Verifying team: Rajasthan Royals
-2026-11-27 21:59:22,958 - Rajasthan Royals logo is displayed
-2026-11-27 21:59:23,802 - Rajasthan Royals - Championship year verified: 2008
-2026-11-27 21:59:23,802 - Verifying team: Royal Challengers Bengaluru
-2026-11-27 21:59:23,868 - Royal Challengers Bengaluru logo is displayed
-2026-11-27 21:59:24,685 - Royal Challengers Bengaluru - Championship year verified: 2025
-2026-11-27 21:59:24,685 - Verifying team: Sunrisers Hyderabad
-2026-11-27 21:59:24,760 - Sunrisers Hyderabad logo is displayed
-2026-11-27 21:59:25,648 - Sunrisers Hyderabad - Championship year verified: 2016
-2026-11-27 21:59:25,648 - All team logos and championship years verified successfully
-2026-11-27 21:59:29,862 - Navigating to IPL website
-2026-11-27 21:59:29,864 - Opening Points Table page
-2026-11-27 21:59:30,597 - Verifying rank 1 team details
-2026-11-27 21:59:30,844 - Rank: 1
-2026-11-27 21:59:30,844 - Team Name: Royal Challengers Bengaluru
-2026-11-27 21:59:30,844 - Matches Played: 14
-2026-11-27 21:59:30,845 - Points: 0
-2026-11-27 21:59:30,845 - Rank 1 team details verified successfully
+2026-11-27 22:51:42,317 - Navigating to IPL homepage
+2026-11-27 22:51:42,331 - Scrolling to the bottom of the IPL homepage
+2026-11-27 22:51:42,356 - Verifying all footer sections
+2026-11-27 22:51:42,436 - All footer sections are displayed
+2026-11-27 22:51:44,486 - Navigating to IPL website
+2026-11-27 22:51:44,497 - Clicking on Teams tab
+2026-11-27 22:51:44,497 - Navigating to IPL website
+2026-11-27 22:51:44,499 - Opening Points Table page
+2026-11-27 22:51:45,021 - Navigating to IPL News section
+2026-11-27 22:51:45,025 - Opening Auction 2026 news article
+2026-11-27 22:51:45,793 - Verifying all team logos and championship winning years
+2026-11-27 22:51:45,804 - Verifying Auction 2026 news article
+2026-11-27 22:51:45,885 - Auction 2026 news article verified successfully
+2026-11-27 22:51:46,302 - Verifying rank 1 team details
+2026-11-27 22:51:46,420 - Total team logos found: 10
+2026-11-27 22:51:46,420 - Verifying team: Chennai Super Kings
+2026-11-27 22:51:46,473 - Chennai Super Kings logo is displayed
+2026-11-27 22:51:46,731 - Rank: 1
+2026-11-27 22:51:46,731 - Team Name: Royal Challengers Bengaluru
+2026-11-27 22:51:46,731 - Matches Played: 14
+2026-11-27 22:51:46,731 - Points: 0
+2026-11-27 22:51:46,731 - Rank 1 team details verified successfully
+2026-11-27 22:51:47,502 - Chennai Super Kings - Championship year verified: 2010
+2026-11-27 22:51:47,503 - Chennai Super Kings - Championship year verified: 2011
+2026-11-27 22:51:47,503 - Chennai Super Kings - Championship year verified: 2018
+2026-11-27 22:51:47,503 - Chennai Super Kings - Championship year verified: 2021
+2026-11-27 22:51:47,503 - Chennai Super Kings - Championship year verified: 2023
+2026-11-27 22:51:47,503 - Verifying team: Delhi Capitals
+2026-11-27 22:51:47,549 - Delhi Capitals logo is displayed
+2026-11-27 22:51:48,554 - Verifying team: Gujarat Titans
+2026-11-27 22:51:48,601 - Gujarat Titans logo is displayed
+2026-11-27 22:51:49,145 - Gujarat Titans - Championship year verified: 2022
+2026-11-27 22:51:49,145 - Verifying team: Kolkata Knight Riders
+2026-11-27 22:51:49,205 - Kolkata Knight Riders logo is displayed
+2026-11-27 22:51:49,714 - Kolkata Knight Riders - Championship year verified: 2012
+2026-11-27 22:51:49,714 - Kolkata Knight Riders - Championship year verified: 2014
+2026-11-27 22:51:49,714 - Kolkata Knight Riders - Championship year verified: 2024
+2026-11-27 22:51:49,714 - Verifying team: Lucknow Super Giants
+2026-11-27 22:51:49,748 - Lucknow Super Giants logo is displayed
+2026-11-27 22:51:50,164 - Verifying team: Mumbai Indians
+2026-11-27 22:51:50,226 - Mumbai Indians logo is displayed
+2026-11-27 22:51:50,747 - Mumbai Indians - Championship year verified: 2013
+2026-11-27 22:51:50,747 - Mumbai Indians - Championship year verified: 2015
+2026-11-27 22:51:50,747 - Mumbai Indians - Championship year verified: 2017
+2026-11-27 22:51:50,747 - Mumbai Indians - Championship year verified: 2019
+2026-11-27 22:51:50,747 - Mumbai Indians - Championship year verified: 2020
+2026-11-27 22:51:50,747 - Verifying team: Punjab Kings
+2026-11-27 22:51:50,799 - Punjab Kings logo is displayed
+2026-11-27 22:51:51,175 - Verifying team: Rajasthan Royals
+2026-11-27 22:51:51,218 - Rajasthan Royals logo is displayed
+2026-11-27 22:51:51,751 - Rajasthan Royals - Championship year verified: 2008
+2026-11-27 22:51:51,751 - Verifying team: Royal Challengers Bengaluru
+2026-11-27 22:51:51,780 - Royal Challengers Bengaluru logo is displayed
+2026-11-27 22:51:52,116 - Royal Challengers Bengaluru - Championship year verified: 2025
+2026-11-27 22:51:52,116 - Verifying team: Sunrisers Hyderabad
+2026-11-27 22:51:52,162 - Sunrisers Hyderabad logo is displayed
+2026-11-27 22:51:52,676 - Sunrisers Hyderabad - Championship year verified: 2016
+2026-11-27 22:51:52,676 - All team logos and championship years verified successfully
+2026-11-27 22:51:57,311 - Navigating to IPL homepage
+2026-11-27 22:51:57,312 - Scrolling to the bottom of the IPL homepage
+2026-11-27 22:51:57,336 - Verifying all footer sections
+2026-11-27 22:51:57,385 - All footer sections are displayed
+2026-11-27 22:52:01,988 - Navigating to IPL website
+2026-11-27 22:52:01,989 - Clicking on Teams tab
+2026-11-27 22:52:03,140 - Verifying all team logos and championship winning years
+2026-11-27 22:52:03,344 - Total team logos found: 10
+2026-11-27 22:52:03,344 - Verifying team: Chennai Super Kings
+2026-11-27 22:52:03,385 - Chennai Super Kings logo is displayed
+2026-11-27 22:52:04,410 - Chennai Super Kings - Championship year verified: 2010
+2026-11-27 22:52:04,410 - Chennai Super Kings - Championship year verified: 2011
+2026-11-27 22:52:04,410 - Chennai Super Kings - Championship year verified: 2018
+2026-11-27 22:52:04,410 - Chennai Super Kings - Championship year verified: 2021
+2026-11-27 22:52:04,410 - Chennai Super Kings - Championship year verified: 2023
+2026-11-27 22:52:04,410 - Verifying team: Delhi Capitals
+2026-11-27 22:52:04,466 - Delhi Capitals logo is displayed
+2026-11-27 22:52:05,531 - Verifying team: Gujarat Titans
+2026-11-27 22:52:05,581 - Gujarat Titans logo is displayed
+2026-11-27 22:52:06,203 - Gujarat Titans - Championship year verified: 2022
+2026-11-27 22:52:06,203 - Verifying team: Kolkata Knight Riders
+2026-11-27 22:52:06,250 - Kolkata Knight Riders logo is displayed
+2026-11-27 22:52:06,894 - Kolkata Knight Riders - Championship year verified: 2012
+2026-11-27 22:52:06,895 - Kolkata Knight Riders - Championship year verified: 2014
+2026-11-27 22:52:06,895 - Kolkata Knight Riders - Championship year verified: 2024
+2026-11-27 22:52:06,895 - Verifying team: Lucknow Super Giants
+2026-11-27 22:52:06,942 - Lucknow Super Giants logo is displayed
+2026-11-27 22:52:07,625 - Verifying team: Mumbai Indians
+2026-11-27 22:52:07,687 - Mumbai Indians logo is displayed
+2026-11-27 22:52:08,339 - Mumbai Indians - Championship year verified: 2013
+2026-11-27 22:52:08,339 - Mumbai Indians - Championship year verified: 2015
+2026-11-27 22:52:08,339 - Mumbai Indians - Championship year verified: 2017
+2026-11-27 22:52:08,339 - Mumbai Indians - Championship year verified: 2019
+2026-11-27 22:52:08,339 - Mumbai Indians - Championship year verified: 2020
+2026-11-27 22:52:08,339 - Verifying team: Punjab Kings
+2026-11-27 22:52:08,402 - Punjab Kings logo is displayed
+2026-11-27 22:52:09,075 - Verifying team: Rajasthan Royals
+2026-11-27 22:52:09,123 - Rajasthan Royals logo is displayed
+2026-11-27 22:52:09,693 - Rajasthan Royals - Championship year verified: 2008
+2026-11-27 22:52:09,694 - Verifying team: Royal Challengers Bengaluru
+2026-11-27 22:52:09,730 - Royal Challengers Bengaluru logo is displayed
+2026-11-27 22:52:10,341 - Royal Challengers Bengaluru - Championship year verified: 2025
+2026-11-27 22:52:10,341 - Verifying team: Sunrisers Hyderabad
+2026-11-27 22:52:10,388 - Sunrisers Hyderabad logo is displayed
+2026-11-27 22:52:10,990 - Sunrisers Hyderabad - Championship year verified: 2016
+2026-11-27 22:52:10,991 - All team logos and championship years verified successfully
+2026-11-27 22:52:15,237 - Navigating to IPL website
+2026-11-27 22:52:15,237 - Opening Points Table page
+2026-11-27 22:52:15,981 - Verifying rank 1 team details
+2026-11-27 22:52:16,240 - Rank: 1
+2026-11-27 22:52:16,240 - Team Name: Royal Challengers Bengaluru
+2026-11-27 22:52:16,240 - Matches Played: 14
+2026-11-27 22:52:16,240 - Points: 0
+2026-11-27 22:52:16,240 - Rank 1 team details verified successfully
+2026-11-27 22:52:20,568 - Navigating to IPL News section
+2026-11-27 22:52:20,569 - Opening Auction 2026 news article
+2026-11-27 22:52:21,129 - Verifying Auction 2026 news article
+2026-11-27 22:52:21,170 - Auction 2026 news article verified successfully

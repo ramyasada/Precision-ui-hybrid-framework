@@ -1,4 +1,3 @@
-
 Feature: Verify IPL Points Table
 
   Scenario: Verify rank 1 team details in points table

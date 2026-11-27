@@ -1,4 +1,7 @@
 runners\ParallelTestRunner.class
 runners\TestRunner.class
+stepdefinitions\TeamSteps.class
+stepdefinitions\PointsTableSteps.class
 stepdefinitions\FooterSteps.class
 hooks\Hooks.class
+stepdefinitions\NewsSteps.class
