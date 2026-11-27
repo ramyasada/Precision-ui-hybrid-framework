@@ -1,0 +1,7 @@
+utils\ScreenShotUtil.class
+utils\LogsFactory.class
+drivers\OptionsFactory.class
+utils\WaitUtil.class
+drivers\DriverFactory.class
+utils\ConfigReader.class
+pages\FooterPage.class

@@ -1,0 +1,4 @@
+runners\ParallelTestRunner.class
+runners\TestRunner.class
+stepdefinitions\FooterSteps.class
+hooks\Hooks.class

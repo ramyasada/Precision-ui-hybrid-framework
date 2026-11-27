@@ -1,0 +1,22 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 20.38 s <<< FAILURE! -- in TestSuite
+runners.ParallelTestRunner.runScenario["Verify footer links in all sections", "Verify IPL Footer Links"](1) -- Time elapsed: 10.30 s <<< FAILURE!
+java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at stepdefinitions.FooterSteps.user_verifies_all_footer_sections_are_displayed(FooterSteps.java:31)
+	at ✽.user verifies all footer sections are displayed(file:///D:/eclipse_folder/webAtomationTesting/src/test/resources/features/f1_verifyFooterLinks.feature:7)
+
+runners.TestRunner.runScenario["Verify footer links in all sections", "Verify IPL Footer Links"](1) -- Time elapsed: 8.581 s <<< FAILURE!
+java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at stepdefinitions.FooterSteps.user_verifies_all_footer_sections_are_displayed(FooterSteps.java:31)
+	at ✽.user verifies all footer sections are displayed(file:///D:/eclipse_folder/webAtomationTesting/src/test/resources/features/f1_verifyFooterLinks.feature:7)
+
