@@ -217,7 +217,7 @@ Through this project, I gained practical experience in:
 
 **Ramya Sada**
 
-GitHub: https://github.com/ramyasada
+GitHub: (https://github.com/ramyasada/WebAutomationTesting)
 
 ---
 
